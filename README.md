@@ -1,6 +1,6 @@
 # Sri Raja Hotel
 
-Coming-soon landing page for **Sri Raja Hotel** — built with React, TypeScript, Vite, Tailwind CSS, and React Router.
+Coming-soon landing page for **Sri Raja Hotel** restaurant — built with React, TypeScript, Vite, Tailwind CSS, and React Router.
 
 ## Tech stack
 
@@ -58,17 +58,24 @@ npm run lint
 
 ## Deployment — Firebase Hosting
 
+Configured for Firebase project **arivoli-academy**, hosting site **sri-raja-hotel**.
+
+| Item | Value |
+|------|--------|
+| Firebase project | `arivoli-academy` |
+| Hosting site | `sri-raja-hotel` |
+| Default URL | https://sri-raja-hotel.web.app |
+
 1. Install Firebase CLI: `npm install -g firebase-tools`
 2. Login: `firebase login`
-3. Initialize (first time): `firebase init hosting` — use `dist` as public directory, configure as SPA
-4. Build and deploy:
+3. Build and deploy:
 
 ```bash
 npm run build
-firebase deploy
+firebase deploy --only hosting:sri-raja-hotel
 ```
 
-`firebase.json` includes SPA rewrite rules so all routes serve `index.html`.
+`firebase.json` and `.firebaserc` are already set up — no `firebase init` needed unless you change project or site.
 
 ## Project structure
 
@@ -83,7 +90,13 @@ src/
 ├── routes/           # AppRoutes.tsx
 ├── styles/
 └── utils/
+public/
+└── logo.svg          # Placeholder 150×150 logo — replace with your image
 ```
+
+## Logo
+
+A placeholder logo lives at `public/logo.svg` (150×150). Replace it with your actual logo file (PNG or SVG), then update `LOGO_SRC` in `src/constants/assets.ts` if the filename changes (e.g. `/logo.png`).
 
 ## Environment variables
 

@@ -1,17 +1,25 @@
 import { APP_NAME } from '../../constants'
+import { LOGO_SIZE, LOGO_SRC } from '../../constants/assets'
 
-export function Logo() {
+type LogoProps = {
+  showName?: boolean
+}
+
+export function Logo({ showName = true }: LogoProps) {
   return (
-    <div className="flex min-w-0 items-center gap-2">
-      <span
-        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary text-sm font-bold text-white"
-        aria-hidden
-      >
-        H
-      </span>
-      <span className="truncate text-base font-semibold text-text-primary sm:text-lg">
-        {APP_NAME}
-      </span>
+    <div className="flex min-w-0 items-center gap-3">
+      <img
+        src={LOGO_SRC}
+        alt={`${APP_NAME} logo`}
+        width={LOGO_SIZE}
+        height={LOGO_SIZE}
+        className="h-10 w-10 shrink-0 rounded-lg object-contain sm:h-12 sm:w-12"
+      />
+      {showName && (
+        <span className="truncate text-base font-semibold text-text-primary sm:text-lg">
+          {APP_NAME}
+        </span>
+      )}
     </div>
   )
 }

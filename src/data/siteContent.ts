@@ -1,12 +1,13 @@
 export const siteContent = {
-  tagline: 'Comfort, tradition, and warm hospitality — coming soon.',
-  intro: 'We are preparing a new online experience for Sri Raja Hotel. Soon you will be able to explore our rooms, dining, and booking options right here.',
-  note: 'Thank you for your patience while we build something special for our guests.',
+  tagline: 'Authentic flavours, tradition, and warm hospitality — coming soon.',
+  intro:
+    'We are preparing a new online home for Sri Raja Hotel restaurant. Soon you will be able to browse our menu, specials, dine-in details, and place enquiries right here.',
+  note: 'Thank you for your patience. Visit us in person for a taste of our kitchen while the website is being prepared.',
   plannedFeatures: [
-    "Rooms & suites with photos and amenities",
-    "Dining and banquet information",
-    "Events and celebrations",
-    "Online booking and enquiries"
+    'Menu, daily specials, and signature dishes',
+    'Dine-in, takeaway, and catering information',
+    'Banquet and celebration packages',
+    'Table reservations and order enquiries',
   ],
   contact: {
     email: 'info@srirajahotel.com',

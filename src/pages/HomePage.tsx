@@ -14,7 +14,10 @@ export function HomePage() {
     <>
       <PageSeo page="home" />
       <div className="space-y-10 sm:space-y-12">
-        <PageBanner title={`Welcome to ${APP_NAME}`} subtitle={tagline} />
+        <PageBanner
+          title={`Welcome to ${APP_NAME}`}
+          subtitle={`Restaurant · ${tagline}`}
+        />
 
         <CardContainer>
           <div className="flex flex-wrap items-center gap-2">
